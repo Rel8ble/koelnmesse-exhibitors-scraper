@@ -1,0 +1,717 @@
+[
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 1,
+    "companyName": "Buram GmbH",
+    "website": "https://www.buram.de",
+    "street": "Fabrikstr. 9a",
+    "postalCode": "16761",
+    "city": "Hennigsdorf",
+    "country": "Germany",
+    "countryCode": "DE",
+    "hallStand": "Hall 3.2 | A030",
+    "hall": "3.2",
+    "stand": "A030",
+    "booths": [
+      {
+        "hallStand": "Hall 3.2 | A030",
+        "hall": "3.2",
+        "stand": "A030"
+      }
+    ],
+    "description": "Since 1954, honey production has been the top priority in our family business",
+    "products": [
+      "Buram Black Forest Honey"
+    ],
+    "brands": [
+      "Balim Honey",
+      "bee garden",
+      "BIQ Honey",
+      "Buram Honey"
+    ],
+    "productGroups": [
+      "Jams",
+      "Fruit spreads",
+      "Honey",
+      "Other spreads",
+      "Organic honey"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Bread & Bakery"
+      ],
+      "Trend subjects": [
+        "Halal",
+        "Kosher",
+        "Organic products",
+        "private label"
+      ],
+      "Distribution channels": [
+        "Products (Manufacturer's brand) for the food wholesale and retail trade",
+        "Products for food service and catering",
+        "Products for the food processing industry",
+        "Provided products (private label) for the food and wholesale and retail trade"
+      ],
+      "Target and outlet markets": [
+        "Australia",
+        "Brazil",
+        "Canada",
+        "China",
+        "Colombia",
+        "East Africa",
+        "Germany",
+        "India",
+        "Japan",
+        "Mexico",
+        "Middle East",
+        "New Zealand",
+        "North Africa",
+        "Northern Europe",
+        "Others Central America",
+        "Others Eastern Europe",
+        "Others Oceania",
+        "Others South America",
+        "Russia",
+        "South Africa",
+        "South East Asia",
+        "Southern Europe",
+        "Türkiye",
+        "USA",
+        "West Africa",
+        "Western Europe"
+      ]
+    },
+    "logoUrl": "https://backends.koelnmesse.io/ausstellerlogos/2025/0250/0012771732/en/images/logo.gif",
+    "sponsoredListing": true,
+    "exhibitorSlug": "buram",
+    "profileUrl": "https://www.anuga.com/exhibitor/buram/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.478Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 2,
+    "companyName": "Frischpack GmbH",
+    "website": "http://www.frischpack.de",
+    "street": "Mailling 11",
+    "postalCode": "83104",
+    "city": "Mailling b. Schönau",
+    "country": "Germany",
+    "countryCode": "DE",
+    "hallStand": "Hall 10.1 | F050",
+    "hall": "10.1",
+    "stand": "F050",
+    "booths": [
+      {
+        "hallStand": "Hall 10.1 | F050",
+        "hall": "10.1",
+        "stand": "F050"
+      }
+    ],
+    "description": "We are the right contact when it comes to the processing and packaging of hardand semi-hard cheese.",
+    "products": [],
+    "brands": [
+      "Frischpack"
+    ],
+    "productGroups": [
+      "Other cheese alternatives",
+      "Hard cheese",
+      "Slicing cheese/semi-hard cheese",
+      "Semi-solid sliced cheese",
+      "Soft cheese",
+      "Cream cheese",
+      "Non-pasteurised cheese",
+      "Goat cheese",
+      "Pasta-filata cheese",
+      "Low calorie cheese",
+      "Organic cheese"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Dairy"
+      ],
+      "Trend subjects": [
+        "Clean Label (organic, natural and non-GMO products)",
+        "Convenience & Snacking",
+        "Organic products",
+        "private label",
+        "Sustainably Produced or Packed"
+      ],
+      "Distribution channels": [
+        "Products (Manufacturer's brand) for the food wholesale and retail trade",
+        "Products for food service and catering",
+        "Products for the food processing industry",
+        "Provided products (private label) for the food and wholesale and retail trade"
+      ],
+      "Target and outlet markets": [
+        "Germany",
+        "Middle East",
+        "Northern Europe",
+        "Others Eastern Europe",
+        "Southern Europe",
+        "USA",
+        "Western Europe"
+      ]
+    },
+    "logoUrl": "https://backends.koelnmesse.io/ausstellerlogos/2025/0250/0002207888/en/images/logo.gif",
+    "sponsoredListing": true,
+    "exhibitorSlug": "frischpack",
+    "profileUrl": "https://www.anuga.com/exhibitor/frischpack/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.496Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 3,
+    "companyName": "Natural Dehydrated Veg. Pvt. Ltd.",
+    "website": "https://www.naturaldehydration.com",
+    "street": "Nana Jadra, Saver Kundla Road 160",
+    "postalCode": "364290",
+    "city": "Mahuva",
+    "country": "India",
+    "countryCode": "IN",
+    "hallStand": "Hall 1.2 | H007a",
+    "hall": "1.2",
+    "stand": "H007a",
+    "booths": [
+      {
+        "hallStand": "Hall 1.2 | H007a",
+        "hall": "1.2",
+        "stand": "H007a"
+      }
+    ],
+    "description": "Established in 2004, we are now the largest supplier of Dehydrated Onion & Garlic in the Region.",
+    "products": [
+      "Toasted Onion Flakes",
+      "Crispy Fried Onions",
+      "Dehydrated Onion Flakes",
+      "Onion Minced 1-3mm",
+      "Onion Chopped 3-5 mm",
+      "Onion Powder",
+      "Onion Granules",
+      "Red/ Pink Onion Flakes",
+      "Red/ Pink onion Minced 1-3mm",
+      "Red/ Pink onion Chopped 3-5mm",
+      "Red/ Pink onion granules",
+      "Red/ Pink onion Powder",
+      "Turmeric Powder (india)",
+      "Red Chilli Powder",
+      "Chilli Flakes (india)",
+      "Garlic Flakes",
+      "Garlic Powder",
+      "Dehydrated Garlic Minced",
+      "Yellow Mustard Seeds",
+      "Brown Mustard Seeds",
+      "Dried Ginger & Ginger Powder",
+      "Curry Powder",
+      "Chicory (Roasted in cubes & powder)"
+    ],
+    "brands": [
+      "Natural's Crispy Onions!"
+    ],
+    "productGroups": [
+      "Fruit and vegetable powder",
+      "Ingredients for ready-meals (non-chilled)",
+      "Dried vegetables"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Fine Food"
+      ],
+      "Trend subjects": [
+        "Halal",
+        "Kosher",
+        "private label"
+      ],
+      "Distribution channels": [
+        "Products (Manufacturer's brand) for the food wholesale and retail trade",
+        "Products for food service and catering",
+        "Products for the food processing industry",
+        "Provided products (private label) for the food and wholesale and retail trade"
+      ],
+      "Target and outlet markets": [
+        "Brazil",
+        "Canada",
+        "Colombia",
+        "Germany",
+        "India",
+        "Mexico",
+        "Middle East",
+        "Others Central America",
+        "Others Eastern Europe",
+        "Others South America",
+        "Russia",
+        "South Africa",
+        "South East Asia",
+        "Türkiye",
+        "USA",
+        "Western Europe"
+      ]
+    },
+    "logoUrl": "https://backends.koelnmesse.io/ausstellerlogos/2025/0250/0040188834/en/images/logo.gif",
+    "sponsoredListing": true,
+    "exhibitorSlug": "natural_dehydrated",
+    "profileUrl": "https://www.anuga.com/exhibitor/natural_dehydrated/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.516Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 4,
+    "companyName": "3F Group Oy",
+    "website": "https://www.3friends.com/",
+    "street": "Kivikonlaita 36",
+    "postalCode": "00940",
+    "city": "Helsinki",
+    "country": "Finland",
+    "countryCode": "FI",
+    "hallStand": "Hall 10.2 | A068",
+    "hall": "10.2",
+    "stand": "A068",
+    "booths": [
+      {
+        "hallStand": "Hall 10.2 | A068",
+        "hall": "10.2",
+        "stand": "A068"
+      }
+    ],
+    "description": null,
+    "products": [],
+    "brands": [
+      "3 Friends"
+    ],
+    "productGroups": [
+      "Ice cream",
+      "Plant-based ice cream"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Fine Food"
+      ],
+      "Trend subjects": [
+        "Clean Label (organic, natural and non-GMO products)",
+        "Convenience & Snacking",
+        "Gourmet & Specialty Food",
+        "Plant-Based Proteins or Food (vegetarian, vegan)"
+      ],
+      "Distribution channels": [
+        "Products (Manufacturer's brand) for the food wholesale and retail trade"
+      ],
+      "Target and outlet markets": [
+        "Germany",
+        "Northern Europe",
+        "Others Eastern Europe",
+        "Southern Europe",
+        "Western Europe"
+      ]
+    },
+    "logoUrl": null,
+    "sponsoredListing": false,
+    "exhibitorSlug": "3f_group_oy",
+    "profileUrl": "https://www.anuga.com/exhibitor/3f_group_oy/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.532Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 5,
+    "companyName": "ICE-Agenzia per la promozione all'estero e l'int.ne delle imprese italiane",
+    "website": "http://www.ice.it",
+    "street": "Via Liszt 21",
+    "postalCode": "00144 ROMA",
+    "city": "(RM)",
+    "country": "Italy",
+    "countryCode": "IT",
+    "hallStand": "Hall 11.2 | C051",
+    "hall": "11.2",
+    "stand": "C051",
+    "booths": [
+      {
+        "hallStand": "Hall 11.2 | C051",
+        "hall": "11.2",
+        "stand": "C051"
+      },
+      {
+        "hallStand": "Hall 11.2 | B060",
+        "hall": "11.2",
+        "stand": "B060"
+      }
+    ],
+    "description": "Italian government agency entrusted with promoting trade, industrial cooperation and investments.",
+    "products": [],
+    "brands": [],
+    "productGroups": [
+      "Associations and organisations"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Associations, organisations, trade press, services, IT",
+        "Fine Food"
+      ]
+    },
+    "logoUrl": "https://backends.koelnmesse.io/ausstellerlogos/2025/0250/0000877379/en/images/logo.gif",
+    "sponsoredListing": true,
+    "exhibitorSlug": "ice",
+    "profileUrl": "https://www.anuga.com/exhibitor/ice/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.545Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 6,
+    "companyName": "3A Management Corp Frontier Bakery",
+    "website": "https://www.youtube.com/@FrontierBakeryca/shorts",
+    "street": "6310 Kestrel Rd",
+    "postalCode": "L5T 1Z3",
+    "city": "MISSISSAUGA L5T 1Z3",
+    "country": "Canada",
+    "countryCode": "CA",
+    "hallStand": "Hall 3.2 | C010",
+    "hall": "3.2",
+    "stand": "C010",
+    "booths": [
+      {
+        "hallStand": "Hall 3.2 | C010",
+        "hall": "3.2",
+        "stand": "C010"
+      }
+    ],
+    "description": null,
+    "products": [],
+    "brands": [
+      "Frontier Bakery",
+      "New Krunch",
+      "Vidhya Foods Inc"
+    ],
+    "productGroups": [
+      "Wheat Bread",
+      "Mixed wheat bread",
+      "Special bread",
+      "Flat breads",
+      "Tortillas",
+      "Other bread types",
+      "Bagels",
+      "Other small baked goods",
+      "Biscuits and crackers",
+      "Baking wafers",
+      "Rusks",
+      "Gingerbread",
+      "Other long-life baked goods",
+      "Seasonings"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Bread & Bakery"
+      ],
+      "Trend subjects": [
+        "Convenience & Snacking",
+        "Gourmet & Specialty Food",
+        "Halal",
+        "Kosher",
+        "private label"
+      ],
+      "Distribution channels": [
+        "Products (Manufacturer's brand) for the food wholesale and retail trade",
+        "Products for food service and catering",
+        "Products for the food processing industry",
+        "Provided products (private label) for the food and wholesale and retail trade"
+      ],
+      "Target and outlet markets": [
+        "Australia",
+        "Brazil",
+        "Canada",
+        "Colombia",
+        "East Africa",
+        "Germany",
+        "Japan",
+        "Mexico",
+        "Middle East",
+        "New Zealand",
+        "Northern Europe",
+        "Others Eastern Europe",
+        "Russia",
+        "South Africa",
+        "Southern Europe",
+        "Türkiye",
+        "USA",
+        "Western Europe"
+      ]
+    },
+    "logoUrl": null,
+    "sponsoredListing": false,
+    "exhibitorSlug": "_3amanagementcorp",
+    "profileUrl": "https://www.anuga.com/exhibitor/_3amanagementcorp/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.559Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 7,
+    "companyName": "ACEITES ESPECIALES TH",
+    "website": "http://www.aeth.mx",
+    "street": "LUIS G. URBINA 4",
+    "postalCode": "11560",
+    "city": "CIUDAD DE MEXICO",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "hallStand": "Hall 3.1 | C078 D079",
+    "hall": "3.1",
+    "stand": "C078 D079",
+    "booths": [
+      {
+        "hallStand": "Hall 3.1 | C078 D079",
+        "hall": "3.1",
+        "stand": "C078 D079"
+      }
+    ],
+    "description": null,
+    "products": [],
+    "brands": [
+      "TRON OILS"
+    ],
+    "productGroups": [
+      "Vegetable oils",
+      "Sunflower oil",
+      "Other Oils",
+      "Organic oils and fats"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Fine Food"
+      ],
+      "Trend subjects": [
+        "Clean Label (organic, natural and non-GMO products)",
+        "Gourmet & Specialty Food",
+        "Kosher",
+        "Organic products",
+        "Plant-Based Proteins or Food (vegetarian, vegan)"
+      ],
+      "Target and outlet markets": [
+        "Australia",
+        "China",
+        "Germany",
+        "Japan",
+        "New Zealand",
+        "Northern Europe",
+        "Others Eastern Europe",
+        "Others Oceania",
+        "Southern Europe",
+        "Türkiye",
+        "Western Europe"
+      ]
+    },
+    "logoUrl": null,
+    "sponsoredListing": false,
+    "exhibitorSlug": "_aeth",
+    "profileUrl": "https://www.anuga.com/exhibitor/_aeth/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.621Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 8,
+    "companyName": "Afreximbank",
+    "website": "http://www.afreximbank.com",
+    "street": "El-Maahad El-Eshteraky, Montazah, Heliopolis, 72B",
+    "postalCode": "11757",
+    "city": "Cairo",
+    "country": "Egypt",
+    "countryCode": "EG",
+    "hallStand": "Hall 11.1 | A058",
+    "hall": "11.1",
+    "stand": "A058",
+    "booths": [
+      {
+        "hallStand": "Hall 11.1 | A058",
+        "hall": "11.1",
+        "stand": "A058"
+      }
+    ],
+    "description": null,
+    "products": [],
+    "brands": [],
+    "productGroups": [
+      "Associations and organisations"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Associations, organisations, trade press, services, IT",
+        "Fine Food"
+      ]
+    },
+    "logoUrl": null,
+    "sponsoredListing": false,
+    "exhibitorSlug": "_afreximbank",
+    "profileUrl": "https://www.anuga.com/exhibitor/_afreximbank/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.693Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 9,
+    "companyName": "ALAZAN",
+    "website": "http://www.alazan.com.mx",
+    "street": "PUENTE DE PAJA 18",
+    "postalCode": "09040",
+    "city": "MEXICO CITY",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "hallStand": "Hall 3.1 | C078 D079",
+    "hall": "3.1",
+    "stand": "C078 D079",
+    "booths": [
+      {
+        "hallStand": "Hall 3.1 | C078 D079",
+        "hall": "3.1",
+        "stand": "C078 D079"
+      }
+    ],
+    "description": null,
+    "products": [],
+    "brands": [
+      "ALAZAN"
+    ],
+    "productGroups": [
+      "Pulses",
+      "Grains"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Fine Food"
+      ],
+      "Distribution channels": [
+        "Products (Manufacturer's brand) for the food wholesale and retail trade"
+      ],
+      "Target and outlet markets": [
+        "Australia",
+        "Brazil",
+        "Canada",
+        "China",
+        "Colombia",
+        "East Africa",
+        "Germany",
+        "India",
+        "Japan",
+        "Mexico",
+        "Middle East",
+        "New Zealand",
+        "North Africa",
+        "Northern Europe",
+        "Others Central America",
+        "Others Eastern Europe",
+        "Others Oceania",
+        "Others South America",
+        "Russia",
+        "South Africa",
+        "South East Asia",
+        "Southern Europe",
+        "Türkiye",
+        "USA",
+        "West Africa",
+        "Western Europe"
+      ]
+    },
+    "logoUrl": null,
+    "sponsoredListing": false,
+    "exhibitorSlug": "_alazan",
+    "profileUrl": "https://www.anuga.com/exhibitor/_alazan/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.958Z"
+  },
+  {
+    "fair": "Anuga",
+    "fairCode": "anuga",
+    "edition": "Anuga 2025",
+    "editionYear": 2025,
+    "position": 10,
+    "companyName": "Baoqing Country Xinfeng Agricultural and Sideline Products Co., Ltd",
+    "website": "http://www.kingplus-world.com",
+    "street": "Lianfeng Village,Baoqing County",
+    "postalCode": "155600",
+    "city": "Shuangyashan",
+    "country": "China",
+    "countryCode": "CN",
+    "hallStand": "Confexhall B052",
+    "hall": null,
+    "stand": null,
+    "booths": [
+      {
+        "hallStand": "Confexhall B052",
+        "hall": null,
+        "stand": null
+      }
+    ],
+    "description": null,
+    "products": [],
+    "brands": [],
+    "productGroups": [
+      "Kernels"
+    ],
+    "catalogue": {
+      "Product sector": [
+        "Fine Food"
+      ],
+      "Target and outlet markets": [
+        "Australia",
+        "Brazil",
+        "Canada",
+        "China",
+        "Colombia",
+        "East Africa",
+        "Germany",
+        "India",
+        "Japan",
+        "Mexico",
+        "Middle East",
+        "New Zealand",
+        "North Africa",
+        "Northern Europe",
+        "Others Central America",
+        "Others Eastern Europe",
+        "Others Oceania",
+        "Others South America",
+        "Russia",
+        "South Africa",
+        "South East Asia",
+        "Southern Europe",
+        "Türkiye",
+        "USA",
+        "West Africa",
+        "Western Europe"
+      ]
+    },
+    "logoUrl": null,
+    "sponsoredListing": false,
+    "exhibitorSlug": "_kingplus-world",
+    "profileUrl": "https://www.anuga.com/exhibitor/_kingplus-world/",
+    "detailsScraped": true,
+    "scrapedAt": "2026-11-15T14:30:16.980Z"
+  }
+]
